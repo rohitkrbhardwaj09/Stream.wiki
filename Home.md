@@ -1,4 +1,4 @@
-## 1. Introduction to Streams
+## [1. Introduction to Streams](https://github.com/rohitkrbhardwaj09/Stream/wiki/1.-Introduction-to-Streams)
 
 * What is a Stream?
 
