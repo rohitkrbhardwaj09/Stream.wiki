@@ -15,40 +15,40 @@
 
 * [Infinite Streams](https://github.com/rohitkrbhardwaj09/Stream/wiki/2.-Stream-Creation#-24-infinite-streams) (Stream.iterate(), Stream.generate())
 
-## 3. Stream Operations
+## [3. Stream Operations](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-3-stream-operations)
 Streams support two types of operations:
 
-### A. Intermediate Operations (lazy)
-* filter()
+### [A. Intermediate Operations](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-a-intermediate-operations-lazy) (lazy)
+* [filter()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-1-filter)
 
-* map()
+* [map()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-2-map)
 
-* flatMap()
+* [flatMap()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-3-flatmap)
 
-* distinct()
+* [distinct()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-4-distinct)
 
-* sorted() and custom sorting
+* [sorted() and custom sorting](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-5-sorted)
 
-* peek() (for debugging)
+* [peek() (for debugging)](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-6-peek)
 
-* limit() and skip()
+* [limit() and skip()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-7-limit-and-skip)
 
-### B. Terminal Operations (eager)
-* forEach()
+### [B. Terminal Operations (eager)](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-b-terminal-operations-eager)
+* [forEach()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-1-foreach)
 
-* toArray()
+* [toArray()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-2-toarray)
 
-* collect() (with Collectors)
+* [collect() (with Collectors)](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-3-collect)
 
-* reduce()
+* [reduce()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-4-reduce)
 
-* count()
+* [count()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-5-count)
 
-* min() and max()
+* [min() and max()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-6-min-and-max)
 
-* anyMatch(), allMatch(), noneMatch()
+* [anyMatch(), allMatch(), noneMatch()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-7-anymatch-allmatch-nonematch)
 
-* findFirst(), findAny()
+* [findFirst(), findAny()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-8-findfirst-and-findany)
 
 ## 4. Collectors and Collect()
 * Collecting to List, Set, Map
