@@ -1,10 +1,10 @@
 ## [1. Introduction to Streams](https://github.com/rohitkrbhardwaj09/Stream/wiki/1.-Introduction-to-Streams)
 
-* What is a Stream?
+* [What is a Stream?](https://github.com/rohitkrbhardwaj09/Stream/wiki/1.-Introduction-to-Streams#-what-is-a-stream)
 
-* Stream vs Collection
+* [Stream vs Collection](https://github.com/rohitkrbhardwaj09/Stream/wiki/1.-Introduction-to-Streams#-stream-vs-collection)
 
-* Internal vs External Iteration
+* [Internal vs External Iteration](https://github.com/rohitkrbhardwaj09/Stream/wiki/1.-Introduction-to-Streams#-internal-vs-external-iteration)
 
 ## 2. Stream Creation
 * From Collections
