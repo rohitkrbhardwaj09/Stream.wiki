@@ -13,7 +13,7 @@
 
 * [From Values](https://github.com/rohitkrbhardwaj09/Stream/wiki/2.-Stream-Creation#-23-stream-from-values)
 
-* [Infinite Streams (Stream.iterate(), Stream.generate())](Infinite Streams (Stream.iterate(), Stream.generate()))
+* [Infinite Streams](https://github.com/rohitkrbhardwaj09/Stream/wiki/2.-Stream-Creation#-24-infinite-streams) (Stream.iterate(), Stream.generate())
 
 ## 3. Stream Operations
 Streams support two types of operations:
