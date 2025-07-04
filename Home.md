@@ -6,14 +6,14 @@
 
 * [Internal vs External Iteration](https://github.com/rohitkrbhardwaj09/Stream/wiki/1.-Introduction-to-Streams#-internal-vs-external-iteration)
 
-## 2. Stream Creation
-* From Collections
+## 2. [Stream Creation](https://github.com/rohitkrbhardwaj09/Stream/wiki/2.-Stream-Creation)
+* [From Collections](https://github.com/rohitkrbhardwaj09/Stream/wiki/2.-Stream-Creation#-21-stream-from-collections)
 
-* From Arrays
+* [From Arrays](https://github.com/rohitkrbhardwaj09/Stream/wiki/2.-Stream-Creation#-22-stream-from-arrays)
 
-* From Values
+* [From Values](https://github.com/rohitkrbhardwaj09/Stream/wiki/2.-Stream-Creation#-23-stream-from-values)
 
-* Infinite Streams (Stream.iterate(), Stream.generate())
+* [Infinite Streams (Stream.iterate(), Stream.generate())](Infinite Streams (Stream.iterate(), Stream.generate()))
 
 ## 3. Stream Operations
 Streams support two types of operations:
