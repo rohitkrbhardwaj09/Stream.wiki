@@ -51,13 +51,13 @@ Streams support two types of operations:
 * [findFirst(), findAny()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-8-findfirst-and-findany)
 
 ## 4. Collectors and Collect()
-* Collecting to List, Set, Map
+* [Collecting to List, Set, Map](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-1-collecting-to-list-set-map)
 
-* joining(), counting(), summarizing
+* [joining()](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-joining), [counting()](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-counting), [summarizing](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-summarizing-int-double-long)
 
-* groupingBy(), partitioningBy()
+* [groupingBy()](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-3-groupingby), [partitioningBy()](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-4-partitioningby)
 
-* Custom collector
+* [Custom collector](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-5-custom-collector-advanced)
 
 ## 5. Primitive Streams
 * IntStream, LongStream, DoubleStream
