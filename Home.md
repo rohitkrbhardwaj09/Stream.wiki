@@ -73,32 +73,32 @@ Streams support two types of operations:
 * [Stateless vs Stateful Operations](https://github.com/rohitkrbhardwaj09/Stream/wiki/6.-Stream-Pipeline-Concepts#-3-stateless-vs-stateful-operations)
 
 ## 7. Parallel Streams
-* When and how to use
+* [When and how to use](https://github.com/rohitkrbhardwaj09/Stream/wiki/7.-Parallel-Streams#-what-is-a-parallel-stream)
 
-* Performance considerations
+* [Performance considerations](https://github.com/rohitkrbhardwaj09/Stream/wiki/7.-Parallel-Streams#-how-to-create-a-parallel-stream)
 
-* Caveats
+* [Caveats](https://github.com/rohitkrbhardwaj09/Stream/wiki/7.-Parallel-Streams#-caveats-and-gotchas)
 
-## 8. Best Practices & Real-World Use Cases
-* Stream vs Loop: when to use
+## [8. Best Practices & Real-World Use Cases](https://github.com/rohitkrbhardwaj09/Stream/wiki/8.-Best-Practices-&-Real%E2%80%90World-Use-Cases#-8-best-practices--real-world-use-cases)
+* [Stream vs Loop: when to use](https://github.com/rohitkrbhardwaj09/Stream/wiki/8.-Best-Practices-&-Real%E2%80%90World-Use-Cases#-stream-vs-loop-when-to-use-what)
 
-* Common mistakes
+* [Common mistakes](https://github.com/rohitkrbhardwaj09/Stream/wiki/8.-Best-Practices-&-Real%E2%80%90World-Use-Cases#-common-mistakes-to-avoid)
 
-* Using streams in data transformation, file processing, etc.
+* [Using streams in data transformation, file processing, etc](https://github.com/rohitkrbhardwaj09/Stream/wiki/8.-Best-Practices-&-Real%E2%80%90World-Use-Cases#-real-world-use-cases)
 
 ## 9. Optional with Streams
-* How Optional fits in
+* [How Optional fits in](https://github.com/rohitkrbhardwaj09/Stream/wiki/9.-Optional-with-Streams#-how-optional-fits-in-with-streams)
 
-* Combining Optional and Stream
+* [Combining Optional and Stream](https://github.com/rohitkrbhardwaj09/Stream/wiki/9.-Optional-with-Streams#-optional--stream)
 
 ## 10. Debugging Streams
-* Using peek()
+* [Using peek()](https://github.com/rohitkrbhardwaj09/Stream/wiki/10.-Debugging-Streams#-1-using-peek-for-debugging)
 
-* IDE breakpoints & logging
+* [IDE breakpoints & logging](https://github.com/rohitkrbhardwaj09/Stream/wiki/10.-Debugging-Streams#-2-ide-debugging-techniques)
 
-## 11. Advanced Topics (Optional but Useful)
-* Custom Collector
+## [11. Advanced Topics (Optional but Useful)](https://github.com/rohitkrbhardwaj09/Stream/wiki/011.-Advanced-Topics-(Optional-but-Useful)#-011-advanced-topics-optional-but-useful)
+* [Custom Collector](https://github.com/rohitkrbhardwaj09/Stream/wiki/011.-Advanced-Topics-(Optional-but-Useful)#-1-custom-collector)
 
-* Stream.Builder
+* [Stream.Builder](https://github.com/rohitkrbhardwaj09/Stream/wiki/011.-Advanced-Topics-(Optional-but-Useful)#-2-streambuilder)
 
-* Spliterator (if curious about internal mechanics)
+* [Spliterator (if curious about internal mechanics)](https://github.com/rohitkrbhardwaj09/Stream/wiki/011.-Advanced-Topics-(Optional-but-Useful)#-3-spliterator-for-internal-mechanics)
