@@ -50,7 +50,7 @@ Streams support two types of operations:
 
 * [findFirst(), findAny()](https://github.com/rohitkrbhardwaj09/Stream/wiki/3.-Stream-Operations#-8-findfirst-and-findany)
 
-## 4. Collectors and Collect()
+## [4. Collectors and Collect()](https://github.com/rohitkrbhardwaj09/Stream/wiki/004.-Collectors-and-Collect()#-4-collectors-and-collect)
 * [Collecting to List, Set, Map](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-1-collecting-to-list-set-map)
 
 * [joining()](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-joining), [counting()](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-counting), [summarizing](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-summarizing-int-double-long)
@@ -59,20 +59,20 @@ Streams support two types of operations:
 
 * [Custom collector](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-5-custom-collector-advanced)
 
-## 5. Primitive Streams
+## [5. Primitive Streams](https://github.com/rohitkrbhardwaj09/Stream/wiki/005.-Primitive-Streams#-5-primitive-streams)
 * [IntStream, LongStream, DoubleStream](https://github.com/rohitkrbhardwaj09/Stream/wiki/5.-Primitive-Streams#-1-intstream-longstream-doublestream)
 
 * [Boxing and Unboxing](https://github.com/rohitkrbhardwaj09/Stream/wiki/5.-Primitive-Streams#-2-boxing-and-unboxing)
 
 * [Range methods (range(), rangeClosed())](https://github.com/rohitkrbhardwaj09/Stream/wiki/5.-Primitive-Streams#-3-range-vs-rangeclosed)
 
-## 6. Stream Pipeline Concepts
+## [6. Stream Pipeline Concepts](https://github.com/rohitkrbhardwaj09/Stream/wiki/006.-Stream-Pipeline-Concepts)
 * [Lazy Evaluation](https://github.com/rohitkrbhardwaj09/Stream/wiki/6.-Stream-Pipeline-Concepts#-1-lazy-evaluation)
 * [Short-circuiting](https://github.com/rohitkrbhardwaj09/Stream/wiki/6.-Stream-Pipeline-Concepts#-2-short-circuiting)
 
 * [Stateless vs Stateful Operations](https://github.com/rohitkrbhardwaj09/Stream/wiki/6.-Stream-Pipeline-Concepts#-3-stateless-vs-stateful-operations)
 
-## 7. Parallel Streams
+## [7. Parallel Streams](https://github.com/rohitkrbhardwaj09/Stream/wiki/007.-Parallel-Streams#-7-parallel-streams)
 * [When and how to use](https://github.com/rohitkrbhardwaj09/Stream/wiki/7.-Parallel-Streams#-what-is-a-parallel-stream)
 
 * [Performance considerations](https://github.com/rohitkrbhardwaj09/Stream/wiki/7.-Parallel-Streams#-how-to-create-a-parallel-stream)
@@ -86,12 +86,12 @@ Streams support two types of operations:
 
 * [Using streams in data transformation, file processing, etc](https://github.com/rohitkrbhardwaj09/Stream/wiki/8.-Best-Practices-&-Real%E2%80%90World-Use-Cases#-real-world-use-cases)
 
-## 9. Optional with Streams
+## [9. Optional with Streams](https://github.com/rohitkrbhardwaj09/Stream/wiki/009.-Optional-with-Streams#-9-optional-with-streams)
 * [How Optional fits in](https://github.com/rohitkrbhardwaj09/Stream/wiki/9.-Optional-with-Streams#-how-optional-fits-in-with-streams)
 
 * [Combining Optional and Stream](https://github.com/rohitkrbhardwaj09/Stream/wiki/9.-Optional-with-Streams#-optional--stream)
 
-## 10. Debugging Streams
+## [10. Debugging Streams](https://github.com/rohitkrbhardwaj09/Stream/wiki/010.-Debugging-Streams#-10-debugging-streams)
 * [Using peek()](https://github.com/rohitkrbhardwaj09/Stream/wiki/10.-Debugging-Streams#-1-using-peek-for-debugging)
 
 * [IDE breakpoints & logging](https://github.com/rohitkrbhardwaj09/Stream/wiki/10.-Debugging-Streams#-2-ide-debugging-techniques)
