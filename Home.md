@@ -6,7 +6,7 @@
 
 * [Internal vs External Iteration](https://github.com/rohitkrbhardwaj09/Stream/wiki/1.-Introduction-to-Streams#-internal-vs-external-iteration)
 
-## 2. [Stream Creation](https://github.com/rohitkrbhardwaj09/Stream/wiki/2.-Stream-Creation)
+## [2. Stream Creation](https://github.com/rohitkrbhardwaj09/Stream/wiki/2.-Stream-Creation)
 * [From Collections](https://github.com/rohitkrbhardwaj09/Stream/wiki/2.-Stream-Creation#-21-stream-from-collections)
 
 * [From Arrays](https://github.com/rohitkrbhardwaj09/Stream/wiki/2.-Stream-Creation#-22-stream-from-arrays)
