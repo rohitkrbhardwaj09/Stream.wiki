@@ -60,11 +60,11 @@ Streams support two types of operations:
 * [Custom collector](https://github.com/rohitkrbhardwaj09/Stream/wiki/4.-Collectors-and-Collect()#-5-custom-collector-advanced)
 
 ## 5. Primitive Streams
-* IntStream, LongStream, DoubleStream
+* [IntStream, LongStream, DoubleStream](https://github.com/rohitkrbhardwaj09/Stream/wiki/5.-Primitive-Streams#-1-intstream-longstream-doublestream)
 
-* Boxing and Unboxing
+* [Boxing and Unboxing](https://github.com/rohitkrbhardwaj09/Stream/wiki/5.-Primitive-Streams#-2-boxing-and-unboxing)
 
-* Range methods (range(), rangeClosed())
+* [Range methods (range(), rangeClosed())](https://github.com/rohitkrbhardwaj09/Stream/wiki/5.-Primitive-Streams#-3-range-vs-rangeclosed)
 
 ## 6. Stream Pipeline Concepts
 * Lazy Evaluation
