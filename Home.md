@@ -67,11 +67,10 @@ Streams support two types of operations:
 * [Range methods (range(), rangeClosed())](https://github.com/rohitkrbhardwaj09/Stream/wiki/5.-Primitive-Streams#-3-range-vs-rangeclosed)
 
 ## 6. Stream Pipeline Concepts
-* Lazy Evaluation
+* [Lazy Evaluation](https://github.com/rohitkrbhardwaj09/Stream/wiki/6.-Stream-Pipeline-Concepts#-1-lazy-evaluation)
+* [Short-circuiting](https://github.com/rohitkrbhardwaj09/Stream/wiki/6.-Stream-Pipeline-Concepts#-2-short-circuiting)
 
-* Short-circuiting
-
-* Stateless vs Stateful Operations
+* [Stateless vs Stateful Operations](https://github.com/rohitkrbhardwaj09/Stream/wiki/6.-Stream-Pipeline-Concepts#-3-stateless-vs-stateful-operations)
 
 ## 7. Parallel Streams
 * When and how to use
